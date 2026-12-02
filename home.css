@@ -59,11 +59,14 @@ kbd { font: 600 0.85em var(--text); border: 1px solid var(--line); border-bottom
 
 .hero-body {
   flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   padding: 0 clamp(20px, 5vw, 64px) 96px;
-  max-width: 1180px;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+  align-items: center;
+  gap: 48px clamp(32px, 5vw, 96px);
 }
 .paydays {
   list-style: none;
@@ -73,27 +76,33 @@ kbd { font: 600 0.85em var(--text); border: 1px solid var(--line); border-bottom
   margin: 0 0 34px;
   padding: 0;
 }
-.paydays li {
+.paydays button {
   font-size: 15px;
   padding: 6px 15px;
   border-radius: 999px;
   border: 1px solid rgba(207, 233, 228, 0.28);
   color: #bcd9d3;
+  background: transparent;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
   opacity: 0;
   transform: translateY(8px);
   animation: chip 0.5s ease-out forwards;
 }
-.paydays li:nth-child(2) { animation-delay: 0.08s; }
-.paydays li:nth-child(3) { animation-delay: 0.16s; }
-.paydays li:nth-child(4) { animation-delay: 0.24s; }
-.paydays li.now {
-  animation-delay: 0.4s;
+.paydays button:nth-child(2) { animation-delay: 0.08s; }
+.paydays button:nth-child(3) { animation-delay: 0.16s; }
+.paydays button:nth-child(4) { animation-delay: 0.24s; }
+.paydays button:hover { border-color: rgba(207, 233, 228, 0.6); color: #fff; }
+.paydays button:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
+.paydays button:nth-child(5) { animation-delay: 0.32s; }
+.paydays button.now {
   background: #eaf6f3;
   border-color: #eaf6f3;
   color: var(--teal-deep);
   font-weight: 600;
 }
-.paydays li.now::after {
+.paydays button.now::after {
   content: "";
   display: inline-block;
   width: 7px; height: 7px;
@@ -105,7 +114,7 @@ kbd { font: 600 0.85em var(--text); border: 1px solid var(--line); border-bottom
 @keyframes chip { to { opacity: 1; transform: none; } }
 
 .hero h1 {
-  font: 700 clamp(44px, 7.4vw, 96px)/1.02 var(--display);
+  font: 700 clamp(44px, 5.4vw, 92px)/1.02 var(--display);
   letter-spacing: -0.025em;
   margin: 0 0 26px;
   color: #fff;
@@ -135,6 +144,91 @@ kbd { font: 600 0.85em var(--text); border: 1px solid var(--line); border-bottom
   animation: cue 1.8s ease-in-out infinite;
 }
 @keyframes cue { 0%, 100% { transform: translateY(0); opacity: 1; } 60% { transform: translateY(14px); opacity: 0; } }
+
+/* ---------------------------------------------------------------- the payday card */
+.payday {
+  margin: 0;
+  justify-self: end;
+  width: min(100%, 470px);
+  padding: 24px 24px 18px;
+  border-radius: 18px;
+  background: #f7faf9;
+  color: var(--ink);
+  box-shadow: 0 40px 90px -30px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  font-size: 15px;
+  animation: rise 0.9s 0.3s cubic-bezier(0.22, 0.8, 0.24, 1) both;
+}
+@keyframes rise { from { opacity: 0; transform: translateY(24px) rotate(-1.5deg); } }
+.pd-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+.pd-name { font: 650 22px var(--display); color: var(--ink); }
+.pd-name b { font-weight: 650; }
+.pd-date { color: #6a7b7e; font-size: 13px; }
+.pd-deposit {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #e6f4f1;
+  color: var(--teal-ink);
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.4s ease, transform 0.5s cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+.pd-deposit.in { opacity: 1; transform: none; }
+.pd-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint-ink); }
+.pd-amt { margin-left: auto; font-variant-numeric: tabular-nums; color: #157a70; }
+.pd-ready {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  margin: 16px 0 10px;
+  padding: 16px;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #e9f6f3, #f3faf8);
+  border: 1px solid #cfe7e1;
+}
+.pd-label { grid-column: 1 / -1; color: #4a5b5f; font-weight: 600; }
+.pd-big { font: 700 40px/1.1 var(--display); color: #17705f; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.pd-done {
+  align-self: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #17705f;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.payday.finished .pd-done { opacity: 1; transform: none; }
+.pd-rows { list-style: none; margin: 0; padding: 0; }
+.pd-rows li {
+  display: grid;
+  grid-template-columns: 1fr 90px 84px;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 4px;
+  border-bottom: 1px solid #e3ebe9;
+  color: #8a9a9c;
+  transition: color 0.3s ease;
+}
+.pd-rows li.on { color: var(--ink); }
+.pd-cat { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pd-bar { height: 6px; border-radius: 3px; background: #e3ebe9; overflow: hidden; }
+.pd-bar i { display: block; height: 100%; width: 0; border-radius: 3px; background: #1e897f; transition: width 0.45s cubic-bezier(0.22, 0.8, 0.24, 1); }
+.pd-val { text-align: right; font-variant-numeric: tabular-nums; }
+.pd-again {
+  margin-top: 14px;
+  border: 0;
+  background: none;
+  padding: 4px 0;
+  color: var(--mint-ink);
+  font: 600 14px var(--text);
+  cursor: pointer;
+}
+.pd-again:hover { text-decoration: underline; }
+.pd-again:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 4px; }
 
 /* ---------------------------------------------------------------- tour */
 .tour {
@@ -279,6 +373,15 @@ footer {
 footer p { margin: 0; display: flex; gap: 22px; }
 
 /* ---------------------------------------------------------------- narrow screens: each step shows its own picture */
+@media (max-width: 1080px) {
+  .hero-body { grid-template-columns: 1fr; padding-top: 24px; }
+  .payday { justify-self: start; }
+}
+@media (max-width: 520px) {
+  .pd-rows li { grid-template-columns: 1fr auto; }
+  .pd-bar { display: none; }
+  .payday { padding: 20px 18px 14px; }
+}
 @media (max-width: 900px) {
   .tour { display: block; }
   .stage-col { display: none; }
@@ -314,8 +417,10 @@ footer p { margin: 0; display: flex; gap: 22px; }
 /* ---------------------------------------------------------------- less motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .paydays li { animation: none; opacity: 1; transform: none; }
+  .paydays button { animation: none; opacity: 1; transform: none; }
   .scroll-cue span { animation: none; }
+  .payday { animation: none; }
+  .pd-deposit, .pd-bar i, .pd-done { transition: none; }
   .window { transition: none; transform: none; opacity: 1; }
   .stage, .spot, .stage img, .step, .progress span { transition: none; }
 }

@@ -9,6 +9,7 @@
   <link rel="icon" href="icon.png" />
   <link rel="stylesheet" href="home.css" />
   <script src="tour.js" defer></script>
+  <script src="payday.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#tour">Skip to the tour</a>
@@ -20,18 +21,39 @@
     </nav>
 
     <div class="hero-body">
-      <ol class="paydays" aria-label="A budget for each pay">
-        <li>July pay</li><li>August pay</li><li>September pay</li><li>October pay</li><li class="now">November pay</li>
-      </ol>
-      <h1>Your budget starts<br />when your pay does.</h1>
-      <p class="lede">Real Budget doesn't reset on the 1st. Start a budget the day your money comes in, give every
-        dollar a job, and close it when you're ready for the next one.</p>
-      <div class="get">
-        <a class="ms-badge" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
-          <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft" />
-        </a>
-        <p>Free for Windows 10 and 11. No account, no ads.</p>
+      <div class="hero-copy">
+        <div class="paydays" role="group" aria-label="Replay a payday">
+          <button type="button" data-month="July">July pay</button><button type="button" data-month="August">August pay</button><button type="button" data-month="September">September pay</button><button type="button" data-month="October">October pay</button><button type="button" class="now" data-month="November" aria-pressed="true">November pay</button>
+        </div>
+        <h1>Your budget starts<br />when your pay does.</h1>
+        <p class="lede">Real Budget doesn't reset on the 1st. Start a budget the day your money comes in, give every
+          dollar a job, and close it when you're ready for the next one.</p>
+        <div class="get">
+          <a class="ms-badge" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
+            <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft" />
+          </a>
+          <p>Free for Windows 10 and 11. No account, no ads.</p>
+        </div>
       </div>
+
+      <figure class="payday" id="payday" aria-label="A payday budget: the salary comes in and every dollar is given a job">
+        <div class="pd-head">
+          <span class="pd-name"><b id="pd-month">November</b> pay</span>
+          <span class="pd-date" id="pd-date">From 25 November</span>
+        </div>
+        <div class="pd-deposit" id="pd-deposit">
+          <span class="pd-dot" aria-hidden="true"></span>
+          <span>Salary</span>
+          <span class="pd-amt">+12,450.00</span>
+        </div>
+        <div class="pd-ready">
+          <span class="pd-label">Ready to budget</span>
+          <span class="pd-big" id="pd-ready">0.00</span>
+          <span class="pd-done" id="pd-done">Every dollar has a job</span>
+        </div>
+        <ul class="pd-rows" id="pd-rows"></ul>
+        <button type="button" class="pd-again" id="pd-again">Get paid again</button>
+      </figure>
     </div>
     <a class="scroll-cue" href="#tour" aria-label="Take the tour"><span></span></a>
   </header>
