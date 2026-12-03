@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Only this site's own files and hCaptcha's spam check load, and the form can only send to Web3Forms. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' https://hcaptcha.com https://*.hcaptcha.com; script-src 'self' https://hcaptcha.com https://*.hcaptcha.com; frame-src https://hcaptcha.com https://*.hcaptcha.com; connect-src https://api.web3forms.com https://hcaptcha.com https://*.hcaptcha.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Contact · Real Budget</title>
+  <meta name="description" content="Send Saturday Software feedback, an idea for Real Budget, or tell us about something that isn't working." />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="site.css" />
+  <link rel="stylesheet" href="contact.css" />
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36" /> Real Budget</a>
+  </header>
+
+  <main>
+    <h1>Contact</h1>
+    <p class="lede">Tell us what you think of Real Budget, what you'd like it to do next, or what isn't working.
+      Every message is read by the people who make it.</p>
+
+    <form id="contact" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="9af1ba86-e7ee-4187-a3ea-9fb91a92d2ae" />
+      <input type="hidden" name="from_name" value="Real Budget website" />
+      <input type="hidden" name="subject" value="Real Budget: feedback" />
+      <!-- A trap for spam robots: people never see it, so anything ticked here isn't sent. -->
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <fieldset class="kind">
+        <legend>What's it about?</legend>
+        <label><input type="radio" name="topic" value="Feedback" checked /> <span>Feedback</span></label>
+        <label><input type="radio" name="topic" value="Feature request" /> <span>An idea or feature request</span></label>
+        <label><input type="radio" name="topic" value="Something isn't working" /> <span>Something isn't working</span></label>
+      </fieldset>
+      <p class="hint problem" hidden>In the app, <b>Settings → Report a problem</b> copies your app version and recent
+        error messages. Paste them below and we can find it faster.</p>
+
+      <div class="field">
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="7" maxlength="5000" required></textarea>
+        <p class="error" id="message-error" hidden>Write a message first.</p>
+      </div>
+
+      <div class="pair">
+        <div class="field">
+          <label for="name">Your name <span class="opt">(optional)</span></label>
+          <input id="name" name="name" type="text" maxlength="100" autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Your email <span class="opt">(optional)</span></label>
+          <input id="email" name="email" type="email" maxlength="200" autocomplete="email" aria-describedby="email-hint" />
+          <p class="hint" id="email-hint">Only if you'd like a reply.</p>
+          <p class="error" id="email-error" hidden>That email address doesn't look complete.</p>
+        </div>
+      </div>
+
+      <div class="field captcha">
+        <div id="captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"></div>
+        <p class="error" id="captcha-error" hidden>Tick the box to show you're a person, then send again.</p>
+        <noscript><p class="hint">The form needs JavaScript for its spam check. You can email saturdaysoftwareco@gmail.com instead.</p></noscript>
+      </div>
+
+      <div class="send">
+        <button type="submit">Send message</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div class="sent" id="sent" hidden tabindex="-1">
+      <h2>Sent. Thank you</h2>
+      <p>Your message is on its way. If you left your email, a reply will come from saturdaysoftwareco@gmail.com.</p>
+      <p><a href="contact.html">Send another</a> · <a href="./">Back to Real Budget</a></p>
+    </div>
+
+    <p class="meta privacy">What you write here, and your name and email if you give them, are sent to Saturday Software
+      by email through Web3Forms, a service that passes them on (see <a href="https://web3forms.com/privacy">its
+      privacy policy</a>). To keep out spam, the form uses <a href="https://www.hcaptcha.com/privacy">hCaptcha</a>,
+      which checks you're a person and sees your browser's details while it does. <a href="privacy.html#contact-form">More in the privacy policy</a>.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Saturday Software · <a href="./">Real Budget</a> · <a href="coming.html">What's coming</a> · <a href="privacy.html">Privacy</a></p>
+  </footer>
+</body>
+</html>

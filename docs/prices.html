@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Prices: TTSE and US stocks · Real Budget guides</title>
-  <meta name="description" content="TTSE prices once a day, US prices with your own free Alpha Vantage key, and typed prices for the rest." />
+  <title>Prices: which exchanges work · Real Budget guides</title>
+  <meta name="description" content="Which exchanges bring in prices by themselves, and typing prices for the rest." />
   <meta name="theme-color" content="#102e33" />
   <link rel="icon" href="../icon.png" />
   <link rel="stylesheet" href="docs.css" />
@@ -25,16 +25,18 @@
     <a class="get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&mode=direct">Get the app</a>
   </header>
   <div class="layout">
-    <nav class="side" id="side" aria-label="All guides"><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your schedule</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html" aria-current="page">Prices: TTSE and US stocks</a></li><li><a href="usd.html">US dollars and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
+    <nav class="side" id="side" aria-label="All guides"><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your timeline</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html" aria-current="page">Prices: which exchanges work</a></li><li><a href="usd.html">US dollars and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
     <main id="content"><article class="guide">
   <p class="crumb"><a href="./">Guides</a> <span aria-hidden="true">›</span> Investments</p>
-  <h1>Prices: TTSE and US stocks</h1>
-  <p class="summary">TTSE prices once a day, US prices with your own free Alpha Vantage key, and typed prices for the rest.</p>
-  <p>What your investments are worth depends on their prices. Real Budget brings in prices from the Trinidad and Tobago Stock Exchange, and from Alpha Vantage for US stocks, so you don't have to type them.</p>
+  <h1>Prices: which exchanges work</h1>
+  <p class="summary">Which exchanges bring in prices by themselves, and typing prices for the rest.</p>
+  <p>What your investments are worth depends on their prices. Real Budget brings in prices from these exchanges, so you don't have to type them:</p>
+<div class="table"><table><thead><tr><th>Exchange</th><th>How prices come in</th><th>What you need</th></tr></thead><tbody><tr><td>Trinidad and Tobago Stock Exchange (TTSE)</td><td>Automatically, once a day after the market closes</td><td>Nothing: turn it on in Settings</td></tr><tr><td>NYSE, Nasdaq, Cboe and the Texas Stock Exchange</td><td>Automatically, each day's close</td><td>A free Alpha Vantage key (about 25 holdings)</td></tr><tr><td>Anywhere else</td><td>You type the price</td><td>Nothing</td></tr></tbody></table></div>
+<aside class="note"><strong>Good to know</strong> A holding's prices are in your money or in US dollars. A share priced in another currency (pounds on the London Stock Exchange, say) can still be tracked by typing its price converted into your money.</aside>
 <figure><img src="img/prices.png" alt="Settings → Investment prices: automatic TTSE prices, your Alpha Vantage key, and the US$ rate" loading="lazy" /><figcaption>Settings → Investment prices: automatic TTSE prices, your Alpha Vantage key, and the US$ rate</figcaption></figure>
 <h2 id="ttse-prices">TTSE prices</h2>
 <p>Turn on <strong>Get TTSE prices automatically</strong> in <strong>Settings → Investment prices</strong>. Once a day after the market closes, while the app is open, Real Budget downloads the exchange's public list of the day's prices and matches it to your holdings. Past prices since each holding's first trade are filled in once.</p>
-<p><strong>Update now</strong> gets them straight away. On an investment account, <strong>Update prices</strong> and <strong>Fill in past prices</strong> do the same for that account.</p>
+<p><strong>Update now</strong> gets them straight away. On an investment account, <strong>Update prices</strong> (beside <em>Prices as of</em>) does the same for that account, and fills in any past prices still missing: it says so when some are.</p>
 <aside class="note"><strong>Good to know</strong> Nothing about what you hold is sent anywhere. The app reads the exchange's public list and matches it on your computer.</aside>
 <h2 id="us-stocks-with-alpha-vantage">US stocks with Alpha Vantage</h2>
 <p>For US stocks, get a free key from <a href="https://www.alphavantage.co/support/#api-key">Alpha Vantage</a> (it takes a minute) and save it in <strong>Settings → Investment prices → US stock prices</strong>. US holdings then get their last 100 trading days once, and each day's close after that.</p>
@@ -44,7 +46,7 @@
 <p>A few symbols are on both the TTSE and a US exchange. They show which, like <code>TTSE:AGL</code> and <code>NYSE:AGL</code>, and you can type them that way too.</p>
 <h2 id="everything-else">Everything else</h2>
 <p>Bonds, other markets and anything not on the TTSE or in US dollars are priced by typing a price on the holding, whenever you have a new one.</p>
-  <section class="see" aria-labelledby="see-title"><h2 id="see-title">See also</h2><ul><li><a href="usd.html"><strong>US dollars and exchange rates</strong><span>Holdings in US dollars, where the rate comes from, and how much of a gain came from the rate moving.</span></a></li><li><a href="trades.html"><strong>Trades, fees and dividends</strong><span>Buys, sales, dividends and reinvestments, fees from your broker's rate, and where the money came from.</span></a></li><li><a href="privacy.html"><strong>Privacy and the app lock</strong><span>Hide amounts with privacy mode, lock the app with a PIN, and exactly when the app goes online.</span></a></li></ul></section>
+  <section class="see" aria-labelledby="see-title"><h2 id="see-title">See also</h2><ul><li><a href="usd.html"><strong>US dollars and exchange rates</strong><span>US$ accounts and holdings, where the rate comes from, and how much of a gain came from the rate moving.</span></a></li><li><a href="trades.html"><strong>Trades, fees and dividends</strong><span>Buys, sales, dividends and reinvestments, TTSE and other fees, orders filled at more than one price, and where the money came from.</span></a></li><li><a href="privacy.html"><strong>Privacy and the app lock</strong><span>Hide amounts with privacy mode, lock the app with a PIN, and exactly when the app goes online.</span></a></li></ul></section>
   <nav class="pager" aria-label="Previous and next guide">
     <a class="prev" href="tradeimport.html"><span>Previous</span>Importing trades</a>
     <a class="next" href="usd.html"><span>Next</span>US dollars and exchange rates</a>
@@ -54,7 +56,7 @@
   </div>
   <footer class="foot">
     <p>© 2026 Saturday Software</p>
-    <p><a href="../privacy.html">Privacy</a><a href="mailto:saturdaysoftwareco@gmail.com?subject=Real%20Budget%20guides">Something missing? Tell us</a></p>
+    <p><a href="../privacy.html">Privacy</a><a href="../contact.html">Something missing? Tell us</a></p>
   </footer>
 </body>
 </html>

@@ -137,3 +137,11 @@ footer {
     background: #8fe3d7;
   }
 }
+
+/* What's coming: each status a short heading, each item a card */
+.coming ul { list-style: none; padding: 0; margin: 12px 0 0; max-width: none; }
+.coming li { margin: 0 0 12px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 12px; }
+.coming h3 { margin: 0 0 4px; font-size: 18px; }
+.coming li p { margin: 0; }
+.coming-what { color: var(--ink-2); font-size: 15px; margin-top: -4px; }
+.suggest { margin-top: 40px; }

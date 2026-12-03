@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Real Budget: budget from payday to payday</title>
-  <meta name="description" content="Start a budget when your pay comes in and close it when you choose. Accounts, credit cards, bills, TTSE shares and reports, all kept on your own Windows PC." />
+  <title>Real Budget: budget on your timeline, on your terms</title>
+  <meta name="description" content="Start a budget whenever you want, like the day you get paid or the 1st of the month, and close it when you choose. Accounts, credit cards, bills, stocks and shares, and reports, all kept on your own Windows PC." />
   <meta name="theme-color" content="#163b42" />
   <link rel="icon" href="icon.png" />
   <link rel="stylesheet" href="home.css" />
   <script src="tour.js" defer></script>
-  <script src="payday.js" defer></script>
+  <script src="timeline.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#tour">Skip to the tour</a>
@@ -17,34 +17,39 @@
   <header class="hero">
     <nav class="top" aria-label="Site">
       <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34" /> Real Budget</a>
-      <span class="top-links"><a href="#tour">Tour</a><a href="#yours">Privacy</a><a href="docs/">Guides</a></span>
+      <span class="top-links"><a href="#tour">Tour</a><a href="#yours">Privacy</a><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="contact.html">Contact</a></span>
     </nav>
 
     <div class="hero-body">
       <div class="hero-copy">
-        <div class="paydays" role="group" aria-label="Replay a payday">
-          <button type="button" data-month="July">July pay</button><button type="button" data-month="August">August pay</button><button type="button" data-month="September">September pay</button><button type="button" data-month="October">October pay</button><button type="button" class="now" data-month="November" aria-pressed="true">November pay</button>
+        <div class="paydays rhythms" role="group" aria-label="How often you budget">
+          <button type="button" data-kind="weekly">Weekly</button><button type="button" class="now" data-kind="fortnightly" aria-pressed="true">Every two weeks</button><button type="button" data-kind="monthly">Monthly</button><button type="button" data-kind="whenever">Whenever you want</button>
         </div>
-        <h1>Your budget starts<br />when your pay does.</h1>
-        <p class="lede">Real Budget doesn't reset on the 1st. Start a budget the day your money comes in, give every
-          dollar a job, and close it when you're ready for the next one.</p>
+        <h1>Budget on your timeline,<br />on your terms.</h1>
+        <p class="lede">Real Budget doesn't reset on the 1st. Start a budget whenever you want, give every dollar a job,
+          and close it when you're ready for the next. It all stays on your computer.</p>
         <div class="get">
-          <a class="ms-badge" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
-            <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft" />
+          <a class="get-btn" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><b>Get Real Budget</b><small>Free from the Microsoft Store</small></span>
           </a>
-          <p>Free for Windows 10 and 11. No account, no ads.</p>
+          <p>For Windows 10 and 11.<br />No account, no subscription, no ads.</p>
         </div>
       </div>
 
-      <figure class="payday" id="payday" aria-label="A payday budget: the salary comes in and every dollar is given a job">
+      <figure class="payday" id="tl" aria-label="A budget that starts when you want and runs as long as you choose: every dollar is given a job">
         <div class="pd-head">
-          <span class="pd-name"><b id="pd-month">November</b> pay</span>
-          <span class="pd-date" id="pd-date">From 25 November</span>
+          <span class="pd-name" id="tl-name">Second half of November</span>
+          <span class="pd-date" id="tl-date">14 to 27 November</span>
+        </div>
+        <div class="tl-strip" aria-hidden="true">
+          <div class="tl-track" id="tl-track"></div>
+          <div class="tl-ends"><span>1 Nov</span><span>Your budgets this month</span><span>30 Nov</span></div>
         </div>
         <div class="pd-deposit" id="pd-deposit">
           <span class="pd-dot" aria-hidden="true"></span>
-          <span>Salary</span>
-          <span class="pd-amt">+12,450.00</span>
+          <span id="pd-src">Pay</span>
+          <span class="pd-amt" id="pd-amt">+5,800.00</span>
         </div>
         <div class="pd-ready">
           <span class="pd-label">Ready to budget</span>
@@ -52,7 +57,7 @@
           <span class="pd-done" id="pd-done">Every dollar has a job</span>
         </div>
         <ul class="pd-rows" id="pd-rows"></ul>
-        <button type="button" class="pd-again" id="pd-again">Get paid again</button>
+        <button type="button" class="pd-again" id="pd-again">Play it again</button>
       </figure>
     </div>
     <a class="scroll-cue" href="#tour" aria-label="Take the tour"><span></span></a>
@@ -90,9 +95,9 @@
 
       <div class="steps">
         <article class="step" data-shot="budget" data-screen="Budget" data-focus="440,130,1400,400">
-          <p class="kicker">Payday</p>
-          <h3>Start a budget when the money lands</h3>
-          <p>Paid on the 25th, every other Friday, or whenever a cheque clears? Start a budget that day. Each one
+          <p class="kicker">Your timeline</p>
+          <h3>Start a budget whenever you want</h3>
+          <p>Every week, every two weeks, once a month, or the day a client pays: start one when it suits you. Each one
             sits in its own tab, and what's left over carries into the next.</p>
           <img class="inline-shot" src="shots/1-budget.png" alt="The November pay budget, with 877.30 ready to budget" width="1920" height="1080" loading="lazy" />
         </article>
@@ -138,10 +143,15 @@
         </article>
 
         <article class="step" data-shot="invest" data-screen="Brokerage" data-focus="410,190,1440,700">
-          <p class="kicker">Investments</p>
-          <h3>TTSE shares, with prices brought in for you</h3>
-          <p>Track shares on the Trinidad and Tobago Stock Exchange, US shares with your own free Alpha Vantage
-            key, and fixed deposits with the interest worked out. See gains, dividends and fees over time.</p>
+          <p class="kicker">Stocks and shares</p>
+          <h3>Your stocks and shares, with prices brought in for you</h3>
+          <p>See gains, dividends and fees over time, and fixed deposits with the interest worked out. Prices come
+            in from:</p>
+          <ul class="exchanges">
+            <li><b>Trinidad and Tobago Stock Exchange:</b> automatically, nothing to sign up for</li>
+            <li><b>NYSE, Nasdaq, Cboe and the Texas Stock Exchange:</b> with your own free Alpha Vantage key</li>
+            <li><b>Anywhere else:</b> type the price yourself</li>
+          </ul>
           <img class="inline-shot" src="shots/4-investments.png" alt="A brokerage account's worth over the past year" width="1920" height="1080" loading="lazy" />
         </article>
 
@@ -164,7 +174,7 @@
     </section>
 
     <section class="yours" id="yours" aria-labelledby="yours-title">
-      <h2 id="yours-title">Your money stays on your computer.</h2>
+      <h2 id="yours-title">On your terms: your money stays on your computer.</h2>
       <div class="promises">
         <div>
           <h3>Nothing to sign up for</h3>
@@ -183,18 +193,19 @@
     </section>
 
     <section class="cta" aria-labelledby="cta-title">
-      <h2 id="cta-title">Ready for your next payday?</h2>
+      <h2 id="cta-title">Ready to budget on your timeline?</h2>
       <p>Already using Real Budget on another computer? Save a backup there, then choose
         <strong>Bring a budget I already have</strong> on this one.</p>
-      <a class="ms-badge" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
-        <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft" loading="lazy" />
+      <a class="get-btn on-light" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b>Get Real Budget</b><small>Free from the Microsoft Store</small></span>
       </a>
     </section>
   </main>
 
   <footer>
     <p>© 2026 Saturday Software</p>
-    <p><a href="docs/">Guides</a><a href="privacy.html">Privacy</a><a href="mailto:saturdaysoftwareco@gmail.com">Contact</a></p>
+    <p><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></p>
   </footer>
 </body>
 </html>

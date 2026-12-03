@@ -1,0 +1,59 @@
+/* The contact page's form, in the site's own teal and mint (site.css has the colours and the dark look). */
+
+form { margin-top: 28px; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+.kind { border: 0; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.kind legend { padding: 0; margin-bottom: 10px; font-weight: 650; }
+.kind label { position: relative; }
+.kind input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.kind span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 60%, #fff); cursor: pointer; font-size: 15px;
+}
+.kind input:checked + span { background: var(--teal); border-color: var(--teal); color: #fff; }
+.kind input:focus-visible + span { outline: 3px solid var(--mint); outline-offset: 2px; }
+
+.field { margin-bottom: 18px; }
+.field label { display: block; margin-bottom: 6px; font-weight: 650; }
+.opt { font-weight: 400; color: var(--ink-2); }
+input[type="text"], input[type="email"], textarea {
+  width: 100%; padding: 11px 14px; border: 1px solid #b9cbc8; border-radius: 10px;
+  background: #fff; color: #17262a; font: inherit; font-size: 16px;
+}
+textarea { resize: vertical; min-height: 9em; line-height: 1.5; }
+input:focus, textarea:focus { outline: 3px solid var(--mint); outline-offset: 0; border-color: var(--mint-ink); }
+[aria-invalid="true"] { border-color: #b3261e; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+.hint { margin: 6px 0 0; font-size: 14px; color: var(--ink-2); }
+.hint.problem { margin: -6px 0 18px; padding: 10px 14px; border-radius: 10px; background: color-mix(in srgb, var(--mint) 18%, transparent); color: var(--ink); }
+.error { margin: 6px 0 0; font-size: 14px; font-weight: 600; color: #b3261e; }
+
+.captcha { min-height: 78px; }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 6px; }
+.send button {
+  padding: 12px 26px; border: 0; border-radius: 10px; background: var(--teal); color: #fff;
+  font: inherit; font-weight: 650; cursor: pointer;
+}
+.send button:hover { background: var(--teal-deep); }
+.send button:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+.send button:disabled { opacity: 0.6; cursor: progress; }
+.status { margin: 0; font-size: 15px; color: var(--ink-2); }
+.status.bad { color: #b3261e; font-weight: 600; }
+
+.sent { margin-top: 28px; padding: 22px 24px; border-radius: 14px; background: color-mix(in srgb, var(--mint) 18%, transparent); }
+.sent h2 { margin-top: 0; }
+.sent:focus { outline: none; }
+.privacy { margin-top: 36px; }
+
+@media (max-width: 560px) { .pair { grid-template-columns: 1fr; } }
+
+@media (prefers-color-scheme: dark) {
+  input[type="text"], input[type="email"], textarea { background: #13292d; color: var(--ink); border-color: #2f5150; }
+  .kind span { background: transparent; }
+  .kind input:checked + span { background: var(--mint); border-color: var(--mint); color: #102e33; }
+  .send button { background: var(--mint); color: #102e33; }
+  .send button:hover { background: #8fe3d7; }
+  .error, .status.bad { color: #ffb4ab; }
+  [aria-invalid="true"] { border-color: #ffb4ab; }
+}
