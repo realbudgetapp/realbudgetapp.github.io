@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Importing a bank statement · Real Budget guides</title>
+  <meta name="description" content="Bring in your bank's CSV, OFX, QFX or QIF file, check every line, and never import the same one twice." />
+  <meta name="theme-color" content="#102e33" />
+  <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="docs.css" />
+  <script src="search-index.js" defer></script>
+  <script src="docs.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="bar">
+    <button class="menu" type="button" aria-label="Guides" aria-expanded="false" aria-controls="side"><span></span></button>
+    <a class="brand" href="../"><img src="../icon.png" alt="" width="28" height="28" /> Real Budget</a>
+    <a class="docs-home" href="./">Guides</a>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Search the guides" aria-label="Search the guides" autocomplete="off" />
+      <kbd class="slash" aria-hidden="true">/</kbd>
+      <ul id="results" class="results" role="listbox" aria-label="Results" hidden></ul>
+    </div>
+    <a class="get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&mode=direct">Get the app</a>
+  </header>
+  <div class="layout">
+    <nav class="side" id="side" aria-label="All guides"><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your schedule</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html">Credit cards, loans and refunds</a></li><li><a href="import.html" aria-current="page">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html">Prices: TTSE and US stocks</a></li><li><a href="usd.html">US dollars and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
+    <main id="content"><article class="guide">
+  <p class="crumb"><a href="./">Guides</a> <span aria-hidden="true">›</span> Accounts</p>
+  <h1>Importing a bank statement</h1>
+  <p class="summary">Bring in your bank's CSV, OFX, QFX or QIF file, check every line, and never import the same one twice.</p>
+  <p>Instead of typing every transaction, download a statement from your online banking and import it. Real Budget reads it, shows you every line first, and recognises anything you already entered yourself.</p>
+<h2 id="import-a-file">Import a file</h2>
+<ol class="steps"><li>Open the account and press <strong>Import</strong>.</li><li>Choose the file from your bank: <strong>CSV</strong>, <strong>OFX</strong>, <strong>QFX</strong> or <strong>QIF</strong>.</li><li>For a CSV, say which column is which (see below). OFX, QFX and QIF files need no setup.</li><li>Check every line, give categories where they're needed, and press <strong>Import</strong>.</li></ol>
+<h2 id="telling-it-about-a-csv-s-columns">Telling it about a CSV's columns</h2>
+<p>Every bank lays out its CSV differently. The first time, Real Budget works out what it can from the column headings and asks you to confirm:</p>
+<ul><li>Which column is the <strong>date</strong>, and how dates are written (day/month/year, say).</li><li>Which is the <strong>description</strong> (the payee), and optionally the notes.</li><li>Whether amounts are <strong>one column, minus for money out</strong>, or <strong>separate money out and money in</strong> columns.</li><li>Optionally the <strong>balance after each line</strong>, which lets Real Budget offer to reconcile with your bank afterwards.</li></ul>
+<figure><img src="img/import-columns.png" alt="Matching a CSV's columns: date, description, and separate money out and money in" loading="lazy" /><figcaption>Matching a CSV's columns: date, description, and separate money out and money in</figcaption></figure>
+<p>This is remembered for the account, so the next statement imports straight away. Card statements that show money out as positive numbers have a box for that.</p>
+<h2 id="the-review">The review</h2>
+<p>Before anything is added, you see every line:</p>
+<figure><img src="img/import-review.png" alt="The review: two new lines needing a category, and one already entered by hand" loading="lazy" /><figcaption>The review: two new lines needing a category, and one already entered by hand</figcaption></figure>
+<ul><li><strong>New</strong> lines are ticked. Give them a category where it says <em>Needs a category</em>.</li><li>Lines you <strong>already entered by hand</strong> are recognised and linked, not added twice.</li><li>Lines from an earlier import of the same file are recognised too, so importing a statement twice adds nothing new.</li></ul>
+<p>Untick any line you don't want, then press <strong>Import</strong>.</p>
+<h2 id="tidy-names-and-rules">Tidy names and rules</h2>
+<p>Banks write payees like <code>POS 4411 SUPERMARKET #12</code>. After importing, Real Budget suggests a tidy name, and <strong>Make rule</strong> turns it into a <a href="rules.html">rule</a>: every future line from that shop gets the tidy name and its category.</p>
+<aside class="note"><strong>Tip</strong> One <strong>Undo</strong> (<kbd>Ctrl</kbd>+<kbd>Z</kbd>) takes a whole import back, so it's safe to try.</aside>
+  <section class="see" aria-labelledby="see-title"><h2 id="see-title">See also</h2><ul><li><a href="rules.html"><strong>Rules fill things in for you</strong><span>Teach Real Budget your payees once, and their category is filled in every time after.</span></a></li><li><a href="reconcile.html"><strong>Reconciling with your bank</strong><span>Check an account against your bank's statement, tick off what matches, and lock it in.</span></a></li><li><a href="transactions.html"><strong>Adding transactions</strong><span>Payments, deposits and transfers, splits and fees, future-dated transactions, and quick editing.</span></a></li></ul></section>
+  <nav class="pager" aria-label="Previous and next guide">
+    <a class="prev" href="cards.html"><span>Previous</span>Credit cards, loans and refunds</a>
+    <a class="next" href="reconcile.html"><span>Next</span>Reconciling with your bank</a>
+  </nav>
+</article></main>
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#import-a-file">Import a file</a></li><li><a href="#telling-it-about-a-csv-s-columns">Telling it about a CSV's columns</a></li><li><a href="#the-review">The review</a></li><li><a href="#tidy-names-and-rules">Tidy names and rules</a></li></ul></nav>
+  </div>
+  <footer class="foot">
+    <p>© 2026 Saturday Software</p>
+    <p><a href="../privacy.html">Privacy</a><a href="mailto:saturdaysoftwareco@gmail.com?subject=Real%20Budget%20guides">Something missing? Tell us</a></p>
+  </footer>
+</body>
+</html>

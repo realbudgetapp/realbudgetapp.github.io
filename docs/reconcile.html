@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reconciling with your bank · Real Budget guides</title>
+  <meta name="description" content="Check an account against your bank's statement, tick off what matches, and lock it in." />
+  <meta name="theme-color" content="#102e33" />
+  <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="docs.css" />
+  <script src="search-index.js" defer></script>
+  <script src="docs.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="bar">
+    <button class="menu" type="button" aria-label="Guides" aria-expanded="false" aria-controls="side"><span></span></button>
+    <a class="brand" href="../"><img src="../icon.png" alt="" width="28" height="28" /> Real Budget</a>
+    <a class="docs-home" href="./">Guides</a>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Search the guides" aria-label="Search the guides" autocomplete="off" />
+      <kbd class="slash" aria-hidden="true">/</kbd>
+      <ul id="results" class="results" role="listbox" aria-label="Results" hidden></ul>
+    </div>
+    <a class="get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&mode=direct">Get the app</a>
+  </header>
+  <div class="layout">
+    <nav class="side" id="side" aria-label="All guides"><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your schedule</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html" aria-current="page">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html">Prices: TTSE and US stocks</a></li><li><a href="usd.html">US dollars and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
+    <main id="content"><article class="guide">
+  <p class="crumb"><a href="./">Guides</a> <span aria-hidden="true">›</span> Accounts</p>
+  <h1>Reconciling with your bank</h1>
+  <p class="summary">Check an account against your bank's statement, tick off what matches, and lock it in.</p>
+  <p>Reconciling checks that your account in Real Budget agrees with your bank. Do it when a statement arrives, or every few weeks with your online banking open. It catches anything missed, entered twice or mistyped.</p>
+<h2 id="reconcile-an-account">Reconcile an account</h2>
+<ol class="steps"><li>Open the account and press <strong>Reconcile</strong>.</li><li>Type the <strong>balance at the bank</strong> and the date it's for. A credit card you owe on is a negative number.</li><li>Press <strong>Continue</strong>.</li><li>Tick off each transaction that's on the statement. The difference shrinks as you go.</li><li>When the difference is <strong>zero</strong>, finish. The ticked transactions are locked as reconciled.</li></ol>
+<figure><img src="img/reconcile.png" alt="Reconciling: the balance your bank shows, and the date it's for" loading="lazy" /><figcaption>Reconciling: the balance your bank shows, and the date it's for</figcaption></figure>
+<h2 id="cleared-and-reconciled">Cleared and reconciled</h2>
+<p>Each transaction has a circle at the end of its row:</p>
+<ul><li><strong>Empty</strong>: not yet seen at the bank.</li><li><strong>Cleared</strong> (ticked): the bank has it. Press <kbd>Space</kbd> on a transaction, or click its circle, to clear it.</li><li><strong>Reconciled</strong> (locked): checked against a statement. Reconciled transactions are protected from accidental changes.</li></ul>
+<p>An account's page shows its balance split into <strong>Cleared</strong> and <strong>Not cleared yet</strong>, so you can compare the cleared amount with your bank at a glance.</p>
+<h2 id="when-it-won-t-balance">When it won't balance</h2>
+<p>If there's a difference left:</p>
+<ul><li>Look for a transaction that's on the statement but not in Real Budget (or the other way round).</li><li>Check amounts for a slip, like 54.90 typed as 45.90.</li><li>Look for something entered twice.</li></ul>
+<p>If a small difference won't go away, you can add a <strong>balance adjustment</strong> for it, so the account matches the bank and you can move on.</p>
+<aside class="note"><strong>Tip</strong> Importing your statement first makes reconciling quick: imported lines are already cleared. See <a href="import.html">Importing a bank statement</a>.</aside>
+  <section class="see" aria-labelledby="see-title"><h2 id="see-title">See also</h2><ul><li><a href="import.html"><strong>Importing a bank statement</strong><span>Bring in your bank's CSV, OFX, QFX or QIF file, check every line, and never import the same one twice.</span></a></li><li><a href="cards.html"><strong>Credit cards, loans and refunds</strong><span>Purchases, payments and refunds on a card, available credit, cashback, and loan payments.</span></a></li><li><a href="transactions.html"><strong>Adding transactions</strong><span>Payments, deposits and transfers, splits and fees, future-dated transactions, and quick editing.</span></a></li></ul></section>
+  <nav class="pager" aria-label="Previous and next guide">
+    <a class="prev" href="import.html"><span>Previous</span>Importing a bank statement</a>
+    <a class="next" href="invest.html"><span>Next</span>Investment accounts</a>
+  </nav>
+</article></main>
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#reconcile-an-account">Reconcile an account</a></li><li><a href="#cleared-and-reconciled">Cleared and reconciled</a></li><li><a href="#when-it-won-t-balance">When it won't balance</a></li></ul></nav>
+  </div>
+  <footer class="foot">
+    <p>© 2026 Saturday Software</p>
+    <p><a href="../privacy.html">Privacy</a><a href="mailto:saturdaysoftwareco@gmail.com?subject=Real%20Budget%20guides">Something missing? Tell us</a></p>
+  </footer>
+</body>
+</html>
