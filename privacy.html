@@ -53,13 +53,14 @@
     <p>An Alpha Vantage key, if you add one, is saved on your computer encrypted, locked by Windows to your user account.</p>
 
     <h2 id="when-the-app-goes-online-and-what-it-sends">When the app goes online, and what it sends</h2>
-    <p>Only to read prices and exchange rates, and only when you turn automatic prices on (they're off to begin with) or
-      press a button that asks for them, such as Update prices. It reads from three places:</p>
+    <p>Only to read prices and exchange rates. It reads from three places:</p>
     <ul>
-      <li><strong>The Trinidad and Tobago Stock Exchange</strong> (stockex.co.tt): its public daily price lists and price
-        history. The app asks for a symbol's history (NGL, say) when it needs past prices.</li>
-      <li><strong>The Central Bank of Trinidad and Tobago</strong> (central-bank.org.tt): its homepage, for the day's US
-        dollar exchange rate.</li>
+      <li><strong>The Trinidad and Tobago Stock Exchange</strong> (stockex.co.tt), only when you turn automatic prices on
+        (they're off to begin with) or press a button that asks for them, such as Update prices: its public daily price
+        lists and price history. The app asks for a symbol's history (NGL, say) when it needs past prices.</li>
+      <li><strong>Frankfurter</strong> (frankfurter.dev), only once an account or holding is in another currency and
+        you've said which currency your own money is: the daily exchange rates between them (US dollars in TT dollars,
+        say). Choose to type the rates yourself and it's never asked. Frankfurter says it keeps no record of who asks.</li>
       <li><strong>Alpha Vantage</strong> (alphavantage.co), only if you add your own key: the US symbols you hold or
         search for, sent with your key, for their prices.</li>
     </ul>
