@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crypto · Real Budget guides</title>
+  <meta name="description" content="Bitcoin and other coins in an investment account, priced in US dollars from CoinGecko." />
+  <meta name="theme-color" content="#102e33" />
+  <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="../chrome.css" />
+  <link rel="stylesheet" href="docs.css" />
+  <script src="search-index.js" defer></script>
+  <script src="docs.js" defer></script>
+  <script src="../chrome.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the guide</a>
+  <header class="site-bar bar">
+    <button class="menu" type="button" aria-label="All guides" aria-expanded="false" aria-controls="side"><span></span></button>
+    <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="./" aria-current="page">Guides</a><a href="../coming.html">What's coming</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></nav>
+    <div class="search" role="search">
+      <input id="q" type="search" placeholder="Search the guides" aria-label="Search the guides" autocomplete="off" />
+      <kbd class="slash" aria-hidden="true">/</kbd>
+      <ul id="results" class="results" role="listbox" aria-label="Results" hidden></ul>
+    </div>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    
+  </header>
+  <div class="layout">
+    <nav class="side" id="side" aria-label="All guides"><div class="side-site"><a href="../">Home</a><a href="../coming.html">What's coming</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></div><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your timeline</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html">Prices: which exchanges work</a></li><li><a href="crypto.html" aria-current="page">Crypto</a></li><li><a href="currencies.html">Other currencies and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
+    <main id="content"><article class="guide">
+  <p class="crumb"><a href="./">Guides</a> <span aria-hidden="true">›</span> Investments</p>
+  <h1>Crypto</h1>
+  <p class="summary">Bitcoin and other coins in an investment account, priced in US dollars from CoinGecko.</p>
+  <p>Coins are holdings like any other: add them to an investment account that's tracked by holdings, with a buy for each purchase. Their prices come from <a href="https://www.coingecko.com/">CoinGecko</a>, in US dollars, with no key or sign-up.</p>
+<figure><img src="img/crypto.png" alt="Holdings: a BSE share and Bitcoin, each in its own currency, with the CoinGecko credit beside the coin's price" loading="lazy" /><figcaption>Holdings: a BSE share and Bitcoin, each in its own currency, with the CoinGecko credit beside the coin's price</figcaption></figure>
+<h2 id="add-a-coin">Add a coin</h2>
+<ol class="steps"><li>On the investment account, press <strong>Add trade</strong> and choose <strong>Buy</strong>.</li><li>In <strong>Symbol</strong>, type the coin's name or symbol with <code>crypto:</code> in front, like <code>crypto:btc</code> or <code>crypto:solana</code>.</li><li>Choose <strong>Search crypto</strong> at the bottom of the suggestions, then pick the coin. The biggest coins come first.</li><li>Enter the date, how much you bought and the price, as on your exchange's receipt.</li></ol>
+<p>The holding is saved as <code>CRYPTO:BTC</code>. Many coins share a symbol, so the app keeps the one you picked (Bitcoin, not another coin that calls itself BTC) and always prices that one.</p>
+<aside class="note"><strong>Tip</strong> Units can have many decimals: 0.00125 BTC is fine.</aside>
+<h2 id="prices">Prices</h2>
+<p>With <strong>Get prices automatically</strong> on (<strong>Settings → Investment prices</strong>), each coin gets its last year of daily prices once, and today's price a few times a day while the app is open. <strong>Update prices</strong> on the account gets them straight away.</p>
+<p>Prices under a cent show with enough digits to read, like 0.00001234.</p>
+<h2 id="coins-in-us-dollars">Coins in US dollars</h2>
+<p>A coin is a holding in US dollars. Its worth shows in US$ with about what that is in your money beneath, and the account's totals are in your money at the day's exchange rate. See <a href="currencies.html">Other currencies and exchange rates</a>.</p>
+<h2 id="importing-coins">Importing coins</h2>
+<p>In a trade file, write a coin's symbol with <code>CRYPTO:</code> in front, like <code>CRYPTO:ETH</code>. The app looks each one up on CoinGecko and takes the biggest coin with that symbol. One it can't find is added with its prices typed in.</p>
+<aside class="note"><strong>Good to know</strong> CoinGecko only learns which coins' prices are asked for, never how much you hold. Their data is credited as &quot;Powered by CoinGecko&quot; beside each coin's price.</aside>
+  <section class="see" aria-labelledby="see-title"><h2 id="see-title">See also</h2><ul><li><a href="prices.html"><strong>Prices: which exchanges work</strong><span>Which exchanges bring in prices by themselves, typing an exchange in front of a symbol, and typing prices for the rest.</span></a></li><li><a href="currencies.html"><strong>Other currencies and exchange rates</strong><span>Accounts and holdings in other currencies, where the rates come from, and how much of a gain came from a rate moving.</span></a></li><li><a href="trades.html"><strong>Trades, fees and dividends</strong><span>Buys, sales, dividends and reinvestments, TTSE and other fees, orders filled at more than one price, and where the money came from.</span></a></li></ul></section>
+  <nav class="pager" aria-label="Previous and next guide">
+    <a class="prev" href="prices.html"><span>Previous</span>Prices: which exchanges work</a>
+    <a class="next" href="currencies.html"><span>Next</span>Other currencies and exchange rates</a>
+  </nav>
+</article></main>
+    <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#add-a-coin">Add a coin</a></li><li><a href="#prices">Prices</a></li><li><a href="#coins-in-us-dollars">Coins in US dollars</a></li><li><a href="#importing-coins">Importing coins</a></li></ul></nav>
+  </div>
+  <p class="missing">Something missing from the guides? <a href="../contact.html?topic=idea">Tell us</a>.</p>
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href=".././#tour">Tour</a></li><li><a href="../docs/">Guides</a></li><li><a href="../coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="../contact.html">Contact</a></li><li><a href="../contact.html?topic=idea">Suggest a feature</a></li><li><a href="../contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="../privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
+  </footer>
+</body>
+</html>
