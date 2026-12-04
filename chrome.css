@@ -1,0 +1,185 @@
+/* The header and footer every page shares (the home page, Privacy, Contact, What's coming and the guides). Its own
+   colours, so it looks the same whatever the page's stylesheet. */
+.site-bar,
+.site-foot,
+.page-top {
+  --c-teal: #1a464d;
+  --c-deep: #102e33;
+  --c-mint: #6fd6c8;
+  --c-mint-hover: #8fe3d7;
+  --c-soft: #cfe9e4;
+  --c-faint: #9fc0ba;
+  --c-display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --c-text: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --c-pad: clamp(18px, 4vw, 56px);
+}
+
+/* ---------------------------------------------------------------- skip link */
+.site-skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 50;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #6fd6c8;
+  color: #102e33;
+  font: 600 15px "Segoe UI", system-ui, sans-serif;
+  text-decoration: none;
+}
+.site-skip:focus { top: 12px; }
+
+/* ---------------------------------------------------------------- the header: stays at the top as you scroll */
+.site-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 8px 28px;
+  min-height: 64px;
+  padding: 10px var(--c-pad);
+  background: rgba(16, 46, 51, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(207, 233, 228, 0.1);
+  font: 400 16px/1.3 var(--c-text);
+}
+.site-bar.on-hero { position: fixed; left: 0; right: 0; background: transparent; border-bottom-color: transparent; backdrop-filter: none; }
+.site-bar.on-hero.scrolled { background: rgba(16, 46, 51, 0.94); backdrop-filter: blur(10px); border-bottom-color: rgba(207, 233, 228, 0.1); }
+.site-bar .brand,
+.site-foot .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font: 650 19px/1 var(--c-display);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-bar .brand img,
+.site-foot .brand img { border-radius: 8px; }
+
+.site-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.site-nav a {
+  position: relative;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--c-soft);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-nav a:hover { color: #fff; background: rgba(207, 233, 228, 0.08); }
+.site-nav a[aria-current="page"] { color: #fff; }
+.site-nav a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--c-mint);
+}
+
+.site-get {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 16px;
+  border-radius: 10px;
+  background: var(--c-mint);
+  color: var(--c-deep);
+  font: 650 15px/1.2 var(--c-text);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+.site-get:hover { background: var(--c-mint-hover); }
+
+.site-menu {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(207, 233, 228, 0.3);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font: 600 15px var(--c-text);
+  cursor: pointer;
+}
+.site-menu span,
+.site-menu span::before,
+.site-menu span::after { display: block; width: 16px; height: 2px; border-radius: 1px; background: currentColor; }
+.site-menu span { position: relative; }
+.site-menu span::before,
+.site-menu span::after { content: ""; position: absolute; left: 0; }
+.site-menu span::before { top: -5px; }
+.site-menu span::after { top: 5px; }
+.site-menu[aria-expanded="true"] span { background: transparent; }
+.site-menu[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+.site-menu[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+
+.site-bar a:focus-visible,
+.site-bar button:focus-visible,
+.site-foot a:focus-visible { outline: 3px solid var(--c-mint); outline-offset: 2px; }
+.site-get:focus-visible { outline-color: #fff; }
+
+/* phones: the links fold into Menu */
+@media (max-width: 760px) {
+  .site-bar { gap: 10px; min-height: 58px; flex-wrap: wrap; }
+  .site-get { margin-left: auto; padding: 8px 12px; font-size: 14px; }
+  .site-menu { display: inline-flex; }
+  .site-nav { display: none; order: 5; width: 100%; flex-direction: column; align-items: stretch; gap: 2px; margin: 4px 0 6px; padding-top: 8px; border-top: 1px solid rgba(207, 233, 228, 0.15); }
+  .site-nav.open { display: flex; }
+  .site-nav a { padding: 12px 10px; font-size: 17px; }
+  .site-nav a[aria-current="page"]::after { left: 0; right: auto; top: 12px; bottom: 12px; width: 3px; height: auto; }
+  .site-bar:has(.site-nav.open) { background: #102e33; backdrop-filter: none; box-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.55); }
+}
+@media (max-width: 380px) {
+  .site-bar .brand span { display: none; }
+}
+
+/* ---------------------------------------------------------------- the teal top of Privacy, Contact and What's coming */
+.page-top {
+  background:
+    radial-gradient(900px 400px at 90% 120%, rgba(111, 214, 200, 0.14), transparent 60%),
+    linear-gradient(180deg, var(--c-deep) 0%, var(--c-teal) 100%);
+  color: #eaf6f3;
+  padding: clamp(36px, 6vw, 72px) var(--c-pad) clamp(36px, 5vw, 60px);
+  margin-top: -1px;
+}
+.page-top-in { max-width: 720px; margin: 0 auto; }
+.page-top h1 { margin: 0 0 12px; font: 700 clamp(34px, 5vw, 52px)/1.08 var(--c-display); letter-spacing: -0.02em; color: #fff; }
+.page-top p { margin: 0; max-width: 60ch; font: 400 clamp(17px, 2vw, 20px)/1.5 var(--c-text); color: var(--c-soft); }
+.page-top p + p { margin-top: 10px; font-size: 15px; color: var(--c-faint); }
+
+/* ---------------------------------------------------------------- the footer */
+.site-foot {
+  margin-top: 64px;
+  padding: 48px var(--c-pad) 28px;
+  background: var(--c-deep);
+  color: var(--c-soft);
+  font: 400 15px/1.55 var(--c-text);
+}
+.foot-in {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(240px, 1.3fr) repeat(3, minmax(120px, 1fr));
+  gap: 32px 40px;
+}
+.foot-about p { margin: 14px 0 18px; max-width: 30ch; color: var(--c-faint); }
+.site-foot h2 { margin: 4px 0 12px; font: 650 14px var(--c-text); color: #fff; }
+.site-foot ul { list-style: none; margin: 0; padding: 0; }
+.site-foot li { margin: 0 0 8px; }
+.site-foot li a { color: var(--c-soft); text-decoration: none; }
+.site-foot li a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.foot-copy { max-width: 1200px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid rgba(207, 233, 228, 0.12); color: var(--c-faint); font-size: 14px; }
+@media (max-width: 760px) {
+  .foot-in { grid-template-columns: 1fr 1fr; }
+  .foot-about { grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-get { transition: none; }
+}

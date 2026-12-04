@@ -22,25 +22,6 @@ body {
   font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 
-header {
-  background: var(--teal);
-  padding: 14px max(20px, calc((100% - 720px) / 2));
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: #fff;
-  font-weight: 650;
-  font-size: 19px;
-  text-decoration: none;
-}
-
-.brand img {
-  border-radius: 8px;
-}
-
 main {
   max-width: 720px;
   margin: 0 auto;
@@ -106,15 +87,6 @@ a:focus-visible {
   background: var(--teal-deep);
 }
 
-footer {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 24px 20px 40px;
-  border-top: 1px solid var(--line);
-  color: var(--ink-2);
-  font-size: 14px;
-}
-
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f2226;
@@ -145,3 +117,15 @@ footer {
 .coming li p { margin: 0; }
 .coming-what { color: var(--ink-2); font-size: 15px; margin-top: -4px; }
 .suggest { margin-top: 40px; }
+
+/* Privacy: "On this page", its sections at a glance */
+.on-page {
+  margin: 0 0 8px;
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.on-page p { margin: 0 0 8px; font-weight: 650; }
+.on-page ol { margin: 0; padding-left: 1.3em; columns: 2 16em; column-gap: 32px; }
+.on-page li { margin: 0 0 6px; break-inside: avoid; }
+h2[id] { scroll-margin-top: 84px; }

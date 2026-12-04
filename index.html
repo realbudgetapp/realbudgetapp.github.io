@@ -8,17 +8,23 @@
   <meta name="theme-color" content="#163b42" />
   <link rel="icon" href="icon.png" />
   <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="chrome.css" />
   <script src="tour.js" defer></script>
   <script src="timeline.js" defer></script>
+  <script src="chrome.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#tour">Skip to the tour</a>
+  <a class="site-skip" href="#tour">Skip to the tour</a>
+  <!-- site-bar -->
+  <header class="site-bar on-hero">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="#tour">Tour</a><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    <button class="site-menu" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
+  </header>
+  <!-- /site-bar -->
 
-  <header class="hero">
-    <nav class="top" aria-label="Site">
-      <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34" /> Real Budget</a>
-      <span class="top-links"><a href="#tour">Tour</a><a href="#yours">Privacy</a><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="contact.html">Contact</a></span>
-    </nav>
+  <div class="hero">
 
     <div class="hero-body">
       <div class="hero-copy">
@@ -61,7 +67,7 @@
       </figure>
     </div>
     <a class="scroll-cue" href="#tour" aria-label="Take the tour"><span></span></a>
-  </header>
+  </div>
 
   <main>
     <section class="tour" id="tour" aria-labelledby="tour-title">
@@ -203,9 +209,20 @@
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Saturday Software</p>
-    <p><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></p>
+  <!-- site-foot -->
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href="./#tour">Tour</a></li><li><a href="docs/">Guides</a></li><li><a href="coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="contact.html?topic=idea">Suggest a feature</a></li><li><a href="contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
   </footer>
+  <!-- /site-foot -->
 </body>
 </html>

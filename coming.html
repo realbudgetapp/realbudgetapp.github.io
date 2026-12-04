@@ -7,17 +7,30 @@
   <meta name="description" content="What's planned for Real Budget, and what's being thought about: more currencies, more stock exchanges and a mobile app." />
   <link rel="icon" href="icon.png" />
   <link rel="stylesheet" href="site.css" />
+  <link rel="stylesheet" href="chrome.css" />
+  <script src="chrome.js" defer></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36" /> Real Budget</a>
+  <a class="site-skip" href="#content">Skip to content</a>
+  <!-- site-bar -->
+  <header class="site-bar">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="docs/">Guides</a><a href="coming.html" aria-current="page">What's coming</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></nav>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    <button class="site-menu" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
   </header>
+  <!-- /site-bar -->
 
-  <main>
-    <h1>What's coming</h1>
-    <p class="lede">Real Budget grows from what the people using it ask for. Here's what's planned and what's being
-      thought about.</p>
-    <p class="meta">There are no dates: each thing comes when it's ready, in a free update from the Microsoft Store.</p>
+  <div class="page-top">
+    <div class="page-top-in">
+      <h1>What's coming</h1>
+      <p>Real Budget grows from what the people using it ask for. Here's what's planned and what's being
+        thought about.</p>
+      <p>There are no dates: each thing comes when it's ready, in a free update from the Microsoft Store.</p>
+    </div>
+  </div>
+
+  <main id="content">
 
     <section class="coming" aria-labelledby="planned">
       <h2 id="planned">Planned</h2>
@@ -55,9 +68,20 @@
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Saturday Software · <a href="./">Real Budget</a> · <a href="privacy.html">Privacy</a> ·
-      <a href="contact.html">Contact</a></p>
+  <!-- site-foot -->
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href="./#tour">Tour</a></li><li><a href="docs/">Guides</a></li><li><a href="coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="contact.html?topic=idea">Suggest a feature</a></li><li><a href="contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
   </footer>
+  <!-- /site-foot -->
 </body>
 </html>

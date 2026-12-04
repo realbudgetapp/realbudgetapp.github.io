@@ -10,18 +10,31 @@
   <meta name="description" content="Send Saturday Software feedback, an idea for Real Budget, or tell us about something that isn't working." />
   <link rel="icon" href="icon.png" />
   <link rel="stylesheet" href="site.css" />
+  <link rel="stylesheet" href="chrome.css" />
   <link rel="stylesheet" href="contact.css" />
   <script src="contact.js" defer></script>
+  <script src="chrome.js" defer></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36" /> Real Budget</a>
+  <a class="site-skip" href="#content">Skip to content</a>
+  <!-- site-bar -->
+  <header class="site-bar">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="privacy.html">Privacy</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    <button class="site-menu" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
   </header>
+  <!-- /site-bar -->
 
-  <main>
-    <h1>Contact</h1>
-    <p class="lede">Tell us what you think of Real Budget, what you'd like it to do next, or what isn't working.
-      Every message is read by the people who make it.</p>
+  <div class="page-top">
+    <div class="page-top-in">
+      <h1>Contact</h1>
+      <p>Tell us what you think of Real Budget, what you'd like it to do next, or what isn't working.
+        Every message is read by the people who make it.</p>
+    </div>
+  </div>
+
+  <main id="content">
 
     <form id="contact" action="https://api.web3forms.com/submit" method="POST" novalidate>
       <input type="hidden" name="access_key" value="9af1ba86-e7ee-4187-a3ea-9fb91a92d2ae" />
@@ -82,8 +95,20 @@
       which checks you're a person and sees your browser's details while it does. <a href="privacy.html#contact-form">More in the privacy policy</a>.</p>
   </main>
 
-  <footer>
-    <p>© 2026 Saturday Software · <a href="./">Real Budget</a> · <a href="coming.html">What's coming</a> · <a href="privacy.html">Privacy</a></p>
+  <!-- site-foot -->
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href="./#tour">Tour</a></li><li><a href="docs/">Guides</a></li><li><a href="coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="contact.html?topic=idea">Suggest a feature</a></li><li><a href="contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
   </footer>
+  <!-- /site-foot -->
 </body>
 </html>

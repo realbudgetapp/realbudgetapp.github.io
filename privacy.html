@@ -7,26 +7,52 @@
   <meta name="description" content="Real Budget keeps your budget on your computer. What the app does and doesn't send, and where." />
   <link rel="icon" href="icon.png" />
   <link rel="stylesheet" href="site.css" />
+  <link rel="stylesheet" href="chrome.css" />
+  <script src="chrome.js" defer></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36" /> Real Budget</a>
+  <a class="site-skip" href="#content">Skip to content</a>
+  <!-- site-bar -->
+  <header class="site-bar">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="docs/">Guides</a><a href="coming.html">What's coming</a><a href="privacy.html" aria-current="page">Privacy</a><a href="contact.html">Contact</a></nav>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    <button class="site-menu" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
   </header>
+  <!-- /site-bar -->
 
-  <main>
-    <h1>Privacy policy</h1>
-    <p class="lede">Your budget stays on your computer. Real Budget has no account to sign up for, no advertising and no
-      analytics, and it never sends your transactions, balances or budgets anywhere.</p>
-    <p class="meta">Effective 3 December 2026. Real Budget is made by Saturday Software.</p>
+  <div class="page-top">
+    <div class="page-top-in">
+      <h1>Privacy policy</h1>
+      <p>Your budget stays on your computer. Real Budget has no account to sign up for, no advertising and no
+        analytics, and it never sends your transactions, balances or budgets anywhere.</p>
+      <p>Effective 3 December 2026. Real Budget is made by Saturday Software.</p>
+    </div>
+  </div>
 
-    <h2>What stays on your computer</h2>
+  <main id="content">
+    <nav class="on-page" aria-label="On this page">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#what-stays-on-your-computer">What stays on your computer</a></li>
+        <li><a href="#when-the-app-goes-online-and-what-it-sends">When the app goes online, and what it sends</a></li>
+        <li><a href="#problem-reports">Problem reports</a></li>
+        <li><a href="#the-microsoft-store">The Microsoft Store</a></li>
+        <li><a href="#contact-form">The contact form on this website</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#your-choices">Your choices</a></li>
+        <li><a href="#changes-and-contact">Changes and contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="what-stays-on-your-computer">What stays on your computer</h2>
     <p>Everything you enter: accounts, transactions, budgets, categories, payees, schedules, rules, investments and
       settings. It's kept in Real Budget's own folder on your computer, with automatic backups beside it.</p>
     <p>If you choose a folder for backup copies in Settings → Backups (one inside OneDrive or Google Drive, say), the app
       saves copies there too. What happens to them next is up to that service and its own privacy terms.</p>
     <p>An Alpha Vantage key, if you add one, is saved on your computer encrypted, locked by Windows to your user account.</p>
 
-    <h2>When the app goes online, and what it sends</h2>
+    <h2 id="when-the-app-goes-online-and-what-it-sends">When the app goes online, and what it sends</h2>
     <p>Only to read prices and exchange rates, and only when you turn automatic prices on (they're off to begin with) or
       press a button that asks for them, such as Update prices. It reads from three places:</p>
     <ul>
@@ -41,11 +67,11 @@
       page asked for. No amounts, names or anything else from your budget is ever sent. The app talks to no other
       website.</p>
 
-    <h2>Problem reports</h2>
+    <h2 id="problem-reports">Problem reports</h2>
     <p>Settings → Report a problem copies a short report to your clipboard: the app's version, your Windows version
       and the app's most recent error messages. Nothing is sent unless you paste it into a message yourself.</p>
 
-    <h2>The Microsoft Store</h2>
+    <h2 id="the-microsoft-store">The Microsoft Store</h2>
     <p>If you install Real Budget from the Microsoft Store, Microsoft handles the download and updates under
       <a href="https://privacy.microsoft.com/privacystatement">Microsoft's own privacy statement</a>. Microsoft gives app
       makers totals of installs and crashes (by country and Windows version, say). They don't say who you are, and they
@@ -61,22 +87,34 @@
       <a href="https://www.hcaptcha.com/privacy">hCaptcha's privacy policy</a>. Apart from that, this website uses no
       cookies and no analytics.</p>
 
-    <h2>Children</h2>
+    <h2 id="children">Children</h2>
     <p>Real Budget isn't made for children and doesn't knowingly collect anything from anyone.</p>
 
-    <h2>Your choices</h2>
+    <h2 id="your-choices">Your choices</h2>
     <p>Your data is yours to keep, move or delete. Export to Excel or save a backup at any time; Settings → Reset
       everything deletes your budgets from this computer. Uninstalling the Microsoft Store version deletes its folder,
       backups included, but not copies in a backup folder you chose.</p>
 
-    <h2>Changes and contact</h2>
+    <h2 id="changes-and-contact">Changes and contact</h2>
     <p>If this policy changes, the new version will be posted here with a new date. Questions: use the
       <a href="contact.html">contact form</a> or email
       <a href="mailto:saturdaysoftwareco@gmail.com">saturdaysoftwareco@gmail.com</a>.</p>
   </main>
 
-  <footer>
-    <p>© 2026 Saturday Software · <a href="./">Real Budget</a> · <a href="coming.html">What's coming</a> · <a href="contact.html">Contact</a></p>
+  <!-- site-foot -->
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href="./#tour">Tour</a></li><li><a href="docs/">Guides</a></li><li><a href="coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="contact.html?topic=idea">Suggest a feature</a></li><li><a href="contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
   </footer>
+  <!-- /site-foot -->
 </body>
 </html>

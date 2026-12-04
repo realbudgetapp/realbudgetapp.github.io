@@ -7,25 +7,28 @@
   <meta name="description" content="Purchases, payments and refunds on a card, available credit, cashback, and loan payments." />
   <meta name="theme-color" content="#102e33" />
   <link rel="icon" href="../icon.png" />
+  <link rel="stylesheet" href="../chrome.css" />
   <link rel="stylesheet" href="docs.css" />
   <script src="search-index.js" defer></script>
   <script src="docs.js" defer></script>
+  <script src="../chrome.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to the guide</a>
-  <header class="bar">
-    <button class="menu" type="button" aria-label="Guides" aria-expanded="false" aria-controls="side"><span></span></button>
-    <a class="brand" href="../"><img src="../icon.png" alt="" width="28" height="28" /> Real Budget</a>
-    <a class="docs-home" href="./">Guides</a>
+  <header class="site-bar bar">
+    <button class="menu" type="button" aria-label="All guides" aria-expanded="false" aria-controls="side"><span></span></button>
+    <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Site"><a href="./" aria-current="page">Guides</a><a href="../coming.html">What's coming</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></nav>
     <div class="search" role="search">
       <input id="q" type="search" placeholder="Search the guides" aria-label="Search the guides" autocomplete="off" />
       <kbd class="slash" aria-hidden="true">/</kbd>
       <ul id="results" class="results" role="listbox" aria-label="Results" hidden></ul>
     </div>
-    <a class="get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&mode=direct">Get the app</a>
+    <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+    
   </header>
   <div class="layout">
-    <nav class="side" id="side" aria-label="All guides"><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your timeline</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html" aria-current="page">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html">Prices: which exchanges work</a></li><li><a href="usd.html">US dollars and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
+    <nav class="side" id="side" aria-label="All guides"><div class="side-site"><a href="../">Home</a><a href="../coming.html">What's coming</a><a href="../privacy.html">Privacy</a><a href="../contact.html">Contact</a></div><div class="side-group"><p class="side-title">Getting started</p><ul><li><a href="start-here.html">Your first budget</a></li></ul></div><div class="side-group"><p class="side-title">Budgeting</p><ul><li><a href="budgets.html">Budgets run on your timeline</a></li><li><a href="ready.html">Give every dollar a job</a></li><li><a href="schedules.html">Schedules: bills and paydays</a></li><li><a href="rules.html">Rules fill things in for you</a></li><li><a href="reports.html">Reports</a></li></ul></div><div class="side-group"><p class="side-title">Accounts</p><ul><li><a href="accounts.html">Accounts and their types</a></li><li><a href="transactions.html">Adding transactions</a></li><li><a href="cards.html" aria-current="page">Credit cards, loans and refunds</a></li><li><a href="import.html">Importing a bank statement</a></li><li><a href="reconcile.html">Reconciling with your bank</a></li></ul></div><div class="side-group"><p class="side-title">Investments</p><ul><li><a href="invest.html">Investment accounts</a></li><li><a href="trades.html">Trades, fees and dividends</a></li><li><a href="tradeimport.html">Importing trades</a></li><li><a href="prices.html">Prices: which exchanges work</a></li><li><a href="usd.html">US dollars and exchange rates</a></li><li><a href="activity.html">Finding trades</a></li></ul></div><div class="side-group"><p class="side-title">Your data</p><ul><li><a href="backups.html">Backups, files and the export</a></li><li><a href="moving.html">Moving to another computer</a></li><li><a href="privacy.html">Privacy and the app lock</a></li><li><a href="keys.html">Keyboard shortcuts and search</a></li></ul></div></nav>
     <main id="content"><article class="guide">
   <p class="crumb"><a href="./">Guides</a> <span aria-hidden="true">›</span> Accounts</p>
   <h1>Credit cards, loans and refunds</h1>
@@ -49,9 +52,19 @@
 </article></main>
     <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#purchases-payments-and-refunds">Purchases, payments and refunds</a></li><li><a href="#refunds-into-a-bank-account">Refunds into a bank account</a></li><li><a href="#available-credit">Available credit</a></li><li><a href="#loans">Loans</a></li></ul></nav>
   </div>
-  <footer class="foot">
-    <p>© 2026 Saturday Software</p>
-    <p><a href="../privacy.html">Privacy</a><a href="../contact.html">Something missing? Tell us</a></p>
+  <p class="missing">Something missing from the guides? <a href="../contact.html?topic=idea">Tell us</a>.</p>
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-about">
+        <a class="brand" href="../"><img src="../icon.png" alt="" width="30" height="30" /><span>Real Budget</span></a>
+        <p>A budget on your timeline, on your terms. Free for Windows 10 and 11.</p>
+        <a class="site-get" href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Get Real Budget</a>
+      </div>
+      <div><h2>The app</h2><ul><li><a href=".././#tour">Tour</a></li><li><a href="../docs/">Guides</a></li><li><a href="../coming.html">What's coming</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="../contact.html">Contact</a></li><li><a href="../contact.html?topic=idea">Suggest a feature</a></li><li><a href="../contact.html?topic=problem">Report a problem</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="../privacy.html">Privacy</a></li><li><a href="https://apps.microsoft.com/detail/9NTS5F66WVSR?referrer=appbadge&amp;mode=direct">Microsoft Store</a></li></ul></div>
+    </div>
+    <p class="foot-copy">© 2026 Saturday Software</p>
   </footer>
 </body>
 </html>
